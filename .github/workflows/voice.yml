@@ -1,5 +1,5 @@
 name: Voice
-# Makes the spoken version of each new brief. Only the two newest files are kept, in the "voice" release.
+# Makes the spoken version of each new brief. Only the files of the two newest briefs are kept, in the "voice" release.
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
       - run: node voice/make.mjs
       - name: Publish
         run: |
-          gh release view voice >/dev/null 2>&1 || gh release create voice --title "Voice" --notes "Spoken version of the newest brief, made by voice/make.mjs with the Kokoro am_michael voice."
+          gh release view voice >/dev/null 2>&1 || gh release create voice --title "Voice" --notes "Spoken version of the newest brief, made by voice/make.mjs with Kokoro."
           gh release upload voice voice/out/*.zip --clobber
-          gh api "repos/$GH_REPO/releases/tags/voice" --jq '.assets | sort_by(.created_at) | reverse | .[2:][].name' |
+          gh api "repos/$GH_REPO/releases/tags/voice" --jq '.assets | sort_by(.created_at) | reverse | .[4:][].name' |
             while read -r old; do gh release delete-asset voice "$old" --yes; done
