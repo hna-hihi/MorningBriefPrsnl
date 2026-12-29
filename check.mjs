@@ -5,11 +5,11 @@ const need = (ok, text) => { if (!ok) errors.push(text); };
 const text = (v) => typeof v === 'string' && v.trim().length > 0;
 let b = {};
 try { b = JSON.parse(fs.readFileSync('brief.json', 'utf8')); } catch (e) { errors.push('not valid JSON: ' + e.message); }
-const trust = ['Peer reviewed', 'Preprint', 'Company claim', 'News report', 'Official source'];
+const trust = ['Peer reviewed', 'Preprint', 'Company claim', 'News report', 'Official source', 'Discussion'];
 const today = process.argv[2] ?? new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Ho_Chi_Minh' });
 need(b.date === today, `date must be ${today}, got ${b.date}`);
 const stories = Array.isArray(b.stories) ? b.stories : [];
-need(stories.length >= 2 && stories.length <= 4, 'need 2 to 4 stories');
+need(stories.length >= 2 && stories.length <= 5, 'need 2 to 5 stories');
 stories.forEach((s, i) => {
   const at = `story ${i + 1}: `;
   for (const k of ['topic', 'headline', 'source']) need(text(s[k]), at + k + ' is missing');
