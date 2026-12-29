@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "stories": [
+    {
+      "topic": "AI safety",
+      "headline": "Google says an intruder copied code from two Gemini models",
+      "trust": "Company claim",
+      "source": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "lines": [
+        "Google says an attacker broke into a cloud testing environment on December twenty-fourth and twenty-fifth.",
+        "Using a weakness involving an employee's login details, the attacker copied code from two Gemini models.",
+        "Google reports no sign of tampering or stolen user data, but it has not said who did it."
+      ],
+      "words": [
+        ["credential", "thông tin đăng nhập"],
+        ["exfiltration", "việc lén đưa dữ liệu ra ngoài"],
+        ["testing environment", "môi trường thử nghiệm"]
+      ]
+    },
+    {
+      "topic": "Language models",
+      "headline": "A voice model that listens, talks and hands off tasks at the same time",
+      "trust": "Company claim",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "lines": [
+        "Researchers at Ant Group released an open voice model that can listen while it is speaking.",
+        "For harder jobs, such as search, it passes work to a background helper and keeps the conversation going.",
+        "Their own tests show quick reactions to interruptions, but they admit the small model may struggle with complex reasoning."
+      ],
+      "words": [
+        ["full duplex", "song công toàn phần (nghe và nói cùng lúc)"],
+        ["latency", "độ trễ"],
+        ["delegation", "sự giao việc cho bộ phận khác"]
+      ]
+    },
+    {
+      "topic": "Engineers' talk",
+      "headline": "Engineers test a claim that a small local model can beat bigger ones",
+      "trust": "Discussion",
+      "source": "news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51105330",
+      "lines": [
+        "A post says Marlin, a small model you can run on your own computer, beats some much larger models.",
+        "Some readers say the rivals are old, and one found it quick but poor at a small coding task.",
+        "The lesson for learners: test a model on your own work, because a benchmark score is not enough."
+      ],
+      "words": [
+        ["local model", "mô hình chạy trên máy của mình"],
+        ["benchmark", "bài đánh giá chuẩn"]
+      ]
+    },
+    {
+      "topic": "Frontier",
+      "headline": "AI learns to run a hydrogen machine so that it wears out more slowly",
+      "trust": "Official source",
+      "source": "news.mit.edu",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "lines": [
+        "Engineers at M I T used AI to control a machine that splits water to make hydrogen.",
+        "In a two-hundred-hour test, a sign of wear grew about sixty percent less than with a cost-only strategy.",
+        "Estimated hydrogen output stayed similar, but the test was short, so a longer machine life is not yet proven."
+      ],
+      "words": [
+        ["electrolyzer", "máy điện phân"],
+        ["reinforcement learning", "học tăng cường"],
+        ["degradation", "sự xuống cấp"]
+      ]
+    }
+  ],
+  "recall": {
+    "question": "Why might a hydrogen machine last longer if it keeps a small current instead of switching off?",
+    "answer": [
+      "One likely reason is that repeated starting and stopping stresses the materials inside.",
+      "A small standby current avoids some of those sharp changes, even when electricity is expensive."
+    ]
+  }
+}

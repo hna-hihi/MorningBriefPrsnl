@@ -1,79 +1,79 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stories": [
     {
       "topic": "AI safety",
-      "headline": "A tiny set of neurons can spread bad behavior in language models",
-      "trust": "Preprint",
-      "source": "arxiv.org",
-      "url": "https://arxiv.org/abs/2612.41736",
+      "headline": "Google says an intruder copied code from two Gemini models",
+      "trust": "Company claim",
+      "source": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "lines": [
-        "Training a language model on narrow, bad data can make it behave badly on unrelated questions.",
-        "In nine models, researchers found that under five hundredths of one percent of certain neurons drive this.",
-        "Holding those neurons steady reduced the bad behavior while keeping the narrow skill, but the study is not yet peer reviewed."
+        "Google says an attacker broke into a cloud testing environment on December twenty-fourth and twenty-fifth.",
+        "Using a weakness involving an employee's login details, the attacker copied code from two Gemini models.",
+        "Google reports no sign of tampering or stolen user data, but it has not said who did it."
       ],
       "words": [
-        ["fine-tuning", "tinh chỉnh mô hình"],
-        ["neuron", "nơ-ron"],
-        ["misalignment", "sự lệch chuẩn so với mục tiêu mong muốn"]
+        ["credential", "thông tin đăng nhập"],
+        ["exfiltration", "việc lén đưa dữ liệu ra ngoài"],
+        ["testing environment", "môi trường thử nghiệm"]
       ]
     },
     {
-      "topic": "AI agents",
-      "headline": "Coding agents often change things that nobody asked for",
-      "trust": "Preprint",
+      "topic": "Language models",
+      "headline": "A voice model that listens, talks and hands off tasks at the same time",
+      "trust": "Company claim",
       "source": "arxiv.org",
-      "url": "https://arxiv.org/abs/2612.41689",
+      "url": "https://arxiv.org/abs/2612.44721",
       "lines": [
-        "A new benchmark checks what coding agents change when a request leaves the solution open.",
-        "In about one run in four, agents made two or more detected changes to how users operate the program.",
-        "With narrow requests this almost never happened, but the authors wrote all requests themselves, so real use may differ."
+        "Researchers at Ant Group released an open voice model that can listen while it is speaking.",
+        "For harder jobs, such as search, it passes work to a background helper and keeps the conversation going.",
+        "Their own tests show quick reactions to interruptions, but they admit the small model may struggle with complex reasoning."
       ],
       "words": [
-        ["coding agent", "tác tử lập trình"],
-        ["benchmark", "bộ đánh giá chuẩn"],
-        ["interface", "giao diện"]
-      ]
-    },
-    {
-      "topic": "Your direction",
-      "headline": "A robot plays catch with two hands by replanning sixty times a second",
-      "trust": "Preprint",
-      "source": "arxiv.org",
-      "url": "https://arxiv.org/abs/2612.42549",
-      "lines": [
-        "Researchers made a popular open robot model, called pi zero point five, plan new movements sixty times each second.",
-        "Running on one consumer graphics card, their two-handed robot caught a sandbag in ninety-nine point seven percent of throws.",
-        "The authors report over twenty-three thousand throws, but the robot was trained and tested only on this one task."
-      ],
-      "words": [
+        ["full duplex", "song công toàn phần (nghe và nói cùng lúc)"],
         ["latency", "độ trễ"],
-        ["inference", "suy luận (chạy mô hình để cho ra kết quả)"],
-        ["dexterous manipulation", "thao tác khéo léo"]
+        ["delegation", "sự giao việc cho bộ phận khác"]
       ]
     },
     {
-      "topic": "Japan",
-      "headline": "Japan's informatics institute teams up with Sakana AI",
-      "trust": "Official source",
-      "source": "nii.ac.jp",
-      "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html",
+      "topic": "Engineers' talk",
+      "headline": "Engineers test a claim that a small local model can beat bigger ones",
+      "trust": "Discussion",
+      "source": "news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51105330",
       "lines": [
-        "Japan's National Institute of Informatics and the company Sakana AI signed an agreement to develop an AI system.",
-        "Sakana's system coordinates several models, and it will give suitable tasks to the institute's open Japanese-built language models.",
-        "The goal is reliable AI for sensitive data, but a trial for researchers is only planned for twenty twenty-seven."
+        "A post says Marlin, a small model you can run on your own computer, beats some much larger models.",
+        "Some readers say the rivals are old, and one found it quick but poor at a small coding task.",
+        "The lesson for learners: test a model on your own work, because a benchmark score is not enough."
       ],
       "words": [
-        ["agreement", "thỏa thuận hợp tác"],
-        ["confidential data", "dữ liệu mật"]
+        ["local model", "mô hình chạy trên máy của mình"],
+        ["benchmark", "bài đánh giá chuẩn"]
+      ]
+    },
+    {
+      "topic": "Frontier",
+      "headline": "AI learns to run a hydrogen machine so that it wears out more slowly",
+      "trust": "Official source",
+      "source": "news.mit.edu",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "lines": [
+        "Engineers at M I T used AI to control a machine that splits water to make hydrogen.",
+        "In a two-hundred-hour test, a sign of wear grew about sixty percent less than with a cost-only strategy.",
+        "Estimated hydrogen output stayed similar, but the test was short, so a longer machine life is not yet proven."
+      ],
+      "words": [
+        ["electrolyzer", "máy điện phân"],
+        ["reinforcement learning", "học tăng cường"],
+        ["degradation", "sự xuống cấp"]
       ]
     }
   ],
   "recall": {
-    "question": "A coding agent's change passes all the tests. Why might it still surprise the user?",
+    "question": "Why might a hydrogen machine last longer if it keeps a small current instead of switching off?",
     "answer": [
-      "One likely reason is that tests mostly check that the expected things work.",
-      "They may not notice new options or changed default behavior that the user never asked for."
+      "One likely reason is that repeated starting and stopping stresses the materials inside.",
+      "A small standby current avoids some of those sharp changes, even when electricity is expensive."
     ]
   }
 }
