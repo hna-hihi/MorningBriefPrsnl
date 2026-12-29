@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "topic": "AI safety",
+      "headline": "A tiny set of neurons can spread bad behavior in language models",
+      "trust": "Preprint",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.41736",
+      "lines": [
+        "Training a language model on narrow, bad data can make it behave badly on unrelated questions.",
+        "In nine models, researchers found that under five hundredths of one percent of certain neurons drive this.",
+        "Holding those neurons steady reduced the bad behavior while keeping the narrow skill, but the study is not yet peer reviewed."
+      ],
+      "words": [
+        ["fine-tuning", "tinh chỉnh mô hình"],
+        ["neuron", "nơ-ron"],
+        ["misalignment", "sự lệch chuẩn so với mục tiêu mong muốn"]
+      ]
+    },
+    {
+      "topic": "AI agents",
+      "headline": "Coding agents often change things that nobody asked for",
+      "trust": "Preprint",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.41689",
+      "lines": [
+        "A new benchmark checks what coding agents change when a request leaves the solution open.",
+        "In about one run in four, agents made two or more detected changes to how users operate the program.",
+        "With narrow requests this almost never happened, but the authors wrote all requests themselves, so real use may differ."
+      ],
+      "words": [
+        ["coding agent", "tác tử lập trình"],
+        ["benchmark", "bộ đánh giá chuẩn"],
+        ["interface", "giao diện"]
+      ]
+    },
+    {
+      "topic": "Your direction",
+      "headline": "A robot plays catch with two hands by replanning sixty times a second",
+      "trust": "Preprint",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.42549",
+      "lines": [
+        "Researchers made a popular open robot model, called pi zero point five, plan new movements sixty times each second.",
+        "Running on one consumer graphics card, their two-handed robot caught a sandbag in ninety-nine point seven percent of throws.",
+        "The authors report over twenty-three thousand throws, but the robot was trained and tested only on this one task."
+      ],
+      "words": [
+        ["latency", "độ trễ"],
+        ["inference", "suy luận (chạy mô hình để cho ra kết quả)"],
+        ["dexterous manipulation", "thao tác khéo léo"]
+      ]
+    },
+    {
+      "topic": "Japan",
+      "headline": "Japan's informatics institute teams up with Sakana AI",
+      "trust": "Official source",
+      "source": "nii.ac.jp",
+      "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html",
+      "lines": [
+        "Japan's National Institute of Informatics and the company Sakana AI signed an agreement to develop an AI system.",
+        "Sakana's system coordinates several models, and it will give suitable tasks to the institute's open Japanese-built language models.",
+        "The goal is reliable AI for sensitive data, but a trial for researchers is only planned for twenty twenty-seven."
+      ],
+      "words": [
+        ["agreement", "thỏa thuận hợp tác"],
+        ["confidential data", "dữ liệu mật"]
+      ]
+    }
+  ],
+  "recall": {
+    "question": "A coding agent's change passes all the tests. Why might it still surprise the user?",
+    "answer": [
+      "One likely reason is that tests mostly check that the expected things work.",
+      "They may not notice new options or changed default behavior that the user never asked for."
+    ]
+  }
+}
