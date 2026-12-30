@@ -1,79 +1,78 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stories": [
     {
       "topic": "AI safety",
-      "headline": "Google says an intruder copied code from two Gemini models",
+      "headline": "Anthropic removes a fraud test that collected details about users' computers",
       "trust": "Company claim",
-      "source": "blog.google",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "support.claude.com",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "lines": [
-        "Google says an attacker broke into a cloud testing environment on December twenty-fourth and twenty-fifth.",
-        "Using a weakness involving an employee's login details, the attacker copied code from two Gemini models.",
-        "Google reports no sign of tampering or stolen user data, but it has not said who did it."
+        "Anthropic has turned off a fraud test in its Claude desktop app, after running it from December fifteenth to twenty-seventh.",
+        "It collected device details, such as hardware and security settings, but Anthropic says it did not read chats or documents.",
+        "The company admits the code was broader than needed, and says it is deleting the data, with limited legal exceptions."
       ],
       "words": [
-        ["credential", "thông tin đăng nhập"],
-        ["exfiltration", "việc lén đưa dữ liệu ra ngoài"],
-        ["testing environment", "môi trường thử nghiệm"]
+        ["fraud prevention", "phòng chống gian lận"],
+        ["device identifier", "mã định danh thiết bị"]
       ]
     },
     {
-      "topic": "Language models",
-      "headline": "A voice model that listens, talks and hands off tasks at the same time",
-      "trust": "Company claim",
+      "topic": "AI agents",
+      "headline": "AI agents can change a model by editing its numbers directly",
+      "trust": "Preprint",
       "source": "arxiv.org",
-      "url": "https://arxiv.org/abs/2612.44721",
+      "url": "https://arxiv.org/abs/2612.44245",
       "lines": [
-        "Researchers at Ant Group released an open voice model that can listen while it is speaking.",
-        "For harder jobs, such as search, it passes work to a background helper and keeps the conversation going.",
-        "Their own tests show quick reactions to interruptions, but they admit the small model may struggle with complex reasoning."
+        "Researchers let AI agents edit the weights of a language model directly, without the usual training method.",
+        "With the strongest editor, the changed model followed five rules about ninety-six percent of the time, without reminders.",
+        "The agents rarely added new reasoning skills, and the study tested only one family of models."
       ],
       "words": [
-        ["full duplex", "song công toàn phần (nghe và nói cùng lúc)"],
-        ["latency", "độ trễ"],
-        ["delegation", "sự giao việc cho bộ phận khác"]
+        ["weights", "trọng số của mô hình"],
+        ["gradient", "độ dốc (dùng để điều chỉnh mô hình khi huấn luyện)"],
+        ["agent", "tác tử (AI tự thực hiện công việc)"]
       ]
     },
     {
       "topic": "Engineers' talk",
-      "headline": "Engineers test a claim that a small local model can beat bigger ones",
+      "headline": "Can ordinary code written by AI beat a neural network?",
       "trust": "Discussion",
       "source": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51105330",
+      "url": "https://news.ycombinator.com/item?id=51115249",
       "lines": [
-        "A post says Marlin, a small model you can run on your own computer, beats some much larger models.",
-        "Some readers say the rivals are old, and one found it quick but poor at a small coding task.",
-        "The lesson for learners: test a model on your own work, because a benchmark score is not enough."
+        "A blog author says an AI coding agent wrote an image classifier, without neural networks, that beats the famous AlexNet.",
+        "Some readers like that code can be easier to check, while others say it is still older machine learning.",
+        "The lesson for learners: try simple methods too, and ask whether a result also works beyond its test."
       ],
       "words": [
-        ["local model", "mô hình chạy trên máy của mình"],
-        ["benchmark", "bài đánh giá chuẩn"]
+        ["image classifier", "bộ phân loại ảnh"],
+        ["neural network", "mạng nơ-ron"],
+        ["heuristic", "quy tắc kinh nghiệm"]
       ]
     },
     {
-      "topic": "Frontier",
-      "headline": "AI learns to run a hydrogen machine so that it wears out more slowly",
+      "topic": "Japan",
+      "headline": "Japan's government wants AI models it can run by itself",
       "trust": "Official source",
-      "source": "news.mit.edu",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source": "digital.go.jp",
+      "url": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
       "lines": [
-        "Engineers at M I T used AI to control a machine that splits water to make hydrogen.",
-        "In a two-hundred-hour test, a sign of wear grew about sixty percent less than with a cost-only strategy.",
-        "Estimated hydrogen output stayed similar, but the test was short, so a longer machine life is not yet proven."
+        "Japan's Digital Agency is asking for language models to use in the government's own AI system from April.",
+        "Suppliers must be able to hand over the model itself, so it does not only run on their own cloud.",
+        "The goal is to depend less on any single provider, and applications close on January twenty-seventh."
       ],
       "words": [
-        ["electrolyzer", "máy điện phân"],
-        ["reinforcement learning", "học tăng cường"],
-        ["degradation", "sự xuống cấp"]
+        ["procurement", "mua sắm công"],
+        ["AI sovereignty", "chủ quyền AI (tự chủ về trí tuệ nhân tạo)"]
       ]
     }
   ],
   "recall": {
-    "question": "Why might a hydrogen machine last longer if it keeps a small current instead of switching off?",
+    "question": "A small model's maths score jumped from about eight percent to fifty percent with no change to its weights. How?",
     "answer": [
-      "One likely reason is that repeated starting and stopping stresses the materials inside.",
-      "A small standby current avoids some of those sharp changes, even when electricity is expensive."
+      "Many of its answers had been cut off before they finished.",
+      "Researchers retried those with thinking mode turned off, so a score can rise without better reasoning."
     ]
   }
 }

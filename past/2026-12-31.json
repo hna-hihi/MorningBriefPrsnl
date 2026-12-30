@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "stories": [
+    {
+      "topic": "AI safety",
+      "headline": "Anthropic removes a fraud test that collected details about users' computers",
+      "trust": "Company claim",
+      "source": "support.claude.com",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "lines": [
+        "Anthropic has turned off a fraud test in its Claude desktop app, after running it from December fifteenth to twenty-seventh.",
+        "It collected device details, such as hardware and security settings, but Anthropic says it did not read chats or documents.",
+        "The company admits the code was broader than needed, and says it is deleting the data, with limited legal exceptions."
+      ],
+      "words": [
+        ["fraud prevention", "phòng chống gian lận"],
+        ["device identifier", "mã định danh thiết bị"]
+      ]
+    },
+    {
+      "topic": "AI agents",
+      "headline": "AI agents can change a model by editing its numbers directly",
+      "trust": "Preprint",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.44245",
+      "lines": [
+        "Researchers let AI agents edit the weights of a language model directly, without the usual training method.",
+        "With the strongest editor, the changed model followed five rules about ninety-six percent of the time, without reminders.",
+        "The agents rarely added new reasoning skills, and the study tested only one family of models."
+      ],
+      "words": [
+        ["weights", "trọng số của mô hình"],
+        ["gradient", "độ dốc (dùng để điều chỉnh mô hình khi huấn luyện)"],
+        ["agent", "tác tử (AI tự thực hiện công việc)"]
+      ]
+    },
+    {
+      "topic": "Engineers' talk",
+      "headline": "Can ordinary code written by AI beat a neural network?",
+      "trust": "Discussion",
+      "source": "news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51115249",
+      "lines": [
+        "A blog author says an AI coding agent wrote an image classifier, without neural networks, that beats the famous AlexNet.",
+        "Some readers like that code can be easier to check, while others say it is still older machine learning.",
+        "The lesson for learners: try simple methods too, and ask whether a result also works beyond its test."
+      ],
+      "words": [
+        ["image classifier", "bộ phân loại ảnh"],
+        ["neural network", "mạng nơ-ron"],
+        ["heuristic", "quy tắc kinh nghiệm"]
+      ]
+    },
+    {
+      "topic": "Japan",
+      "headline": "Japan's government wants AI models it can run by itself",
+      "trust": "Official source",
+      "source": "digital.go.jp",
+      "url": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
+      "lines": [
+        "Japan's Digital Agency is asking for language models to use in the government's own AI system from April.",
+        "Suppliers must be able to hand over the model itself, so it does not only run on their own cloud.",
+        "The goal is to depend less on any single provider, and applications close on January twenty-seventh."
+      ],
+      "words": [
+        ["procurement", "mua sắm công"],
+        ["AI sovereignty", "chủ quyền AI (tự chủ về trí tuệ nhân tạo)"]
+      ]
+    }
+  ],
+  "recall": {
+    "question": "A small model's maths score jumped from about eight percent to fifty percent with no change to its weights. How?",
+    "answer": [
+      "Many of its answers had been cut off before they finished.",
+      "Researchers retried those with thinking mode turned off, so a score can rise without better reasoning."
+    ]
+  }
+}
