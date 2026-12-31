@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-01",
+  "stories": [
+    {
+      "topic": "Language models",
+      "headline": "River AI releases a very large model that others can download",
+      "trust": "Company claim",
+      "source": "river.ai",
+      "url": "https://river.ai/river-1-base",
+      "lines": [
+        "River AI has released River One Base, a model with about two point seven trillion parameters that others can download.",
+        "It is very sparse, so only about fifty-three billion of those parameters work on each small piece of text.",
+        "The company says it beats a DeepSeek model on coding and maths tests, but does worse on trivia questions."
+      ],
+      "words": [
+        ["base model", "mô hình nền (chưa tinh chỉnh để làm theo yêu cầu)"],
+        ["open weights", "trọng số mở (được công bố để tải về)"],
+        ["sparsity", "tính thưa (mỗi lần chỉ dùng một phần nhỏ của mô hình)"]
+      ]
+    },
+    {
+      "topic": "Robot learning",
+      "headline": "A small robot model learns to remember what it can no longer see",
+      "trust": "Preprint",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "lines": [
+        "Researchers trained a fairly small model, called Worv Zero, to remember, reason and control a robot by writing text.",
+        "It learned from about twenty-six thousand simulated examples, and succeeded about ninety-three percent of the time on a memory test.",
+        "No real robot was tested, and it scored poorly when memory, reasoning and action were combined in harder tasks."
+      ],
+      "words": [
+        ["simulation", "mô phỏng"],
+        ["demonstration", "mẫu thao tác để robot học theo"]
+      ]
+    },
+    {
+      "topic": "Engineers' talk",
+      "headline": "ChatGPT's desktop app sent code changes even with analytics off",
+      "trust": "Discussion",
+      "source": "news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51133672",
+      "lines": [
+        "A blog author says the ChatGPT desktop app uploaded code changes, even with training and analytics turned off.",
+        "An OpenAI reply copied into the discussion admits a bug and promises deletion, but some readers say outsiders cannot check.",
+        "For learners: keep secret keys out of project folders, and consider running AI coding tools in an isolated space."
+      ],
+      "words": [
+        ["analytics", "dữ liệu phân tích việc sử dụng"],
+        ["opt out", "chọn không tham gia"],
+        ["sandbox", "môi trường cách ly"]
+      ]
+    },
+    {
+      "topic": "Frontier",
+      "headline": "AI agents work out what a molecule looks like from its signals",
+      "trust": "Company claim",
+      "source": "research.google",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "lines": [
+        "Chemists often study a molecule with a magnet and radio waves, then puzzle out its structure from the signals.",
+        "Google built a team of AI agents that suggest structures, predict their signals, and send poor guesses back for fixing.",
+        "Google says it got nineteen of twenty test molecules right first time, but that is a small test."
+      ],
+      "words": [
+        ["nuclear magnetic resonance", "cộng hưởng từ hạt nhân"],
+        ["spectrum", "phổ (tín hiệu đo được)"],
+        ["molecular structure", "cấu trúc phân tử"]
+      ]
+    }
+  ],
+  "recall": {
+    "question": "A robot model does well in a simulator. Why might its timing fail on a real robot?",
+    "answer": [
+      "In one of the simulators used, the world pauses while the model is thinking.",
+      "A real scene keeps changing, so a slow decision may arrive too late."
+    ]
+  }
+}
