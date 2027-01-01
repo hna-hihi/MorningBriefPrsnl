@@ -1,79 +1,77 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
       "topic": "Language models",
-      "headline": "River AI releases a very large model that others can download",
+      "headline": "Grok 5 arrives in beta, with a focus on coding and engineering",
       "trust": "Company claim",
-      "source": "river.ai",
-      "url": "https://river.ai/river-1-base",
+      "source": "spacexsi.com",
+      "url": "https://spacexsi.com/news/grok-5",
       "lines": [
-        "River AI has released River One Base, a model with about two point seven trillion parameters that others can download.",
-        "It is very sparse, so only about fifty-three billion of those parameters work on each small piece of text.",
-        "The company says it beats a DeepSeek model on coding and maths tests, but does worse on trivia questions."
+        "SpaceX Super Intelligence has released a beta, or early test version, of its new model, Grok Five.",
+        "The company says it often matches leading rivals on coding tests, and can cost much less per task.",
+        "Its own table also shows Grok behind some rivals elsewhere, and the full safety report is still to come."
       ],
       "words": [
-        ["base model", "mô hình nền (chưa tinh chỉnh để làm theo yêu cầu)"],
-        ["open weights", "trọng số mở (được công bố để tải về)"],
-        ["sparsity", "tính thưa (mỗi lần chỉ dùng một phần nhỏ của mô hình)"]
+        ["benchmark", "bài kiểm tra chuẩn để so sánh mô hình"],
+        ["beta", "bản thử nghiệm"]
       ]
     },
     {
-      "topic": "Robot learning",
-      "headline": "A small robot model learns to remember what it can no longer see",
+      "topic": "Computer vision",
+      "headline": "One model builds and edits detailed 3D shapes, one region at a time",
       "trust": "Preprint",
       "source": "arxiv.org",
-      "url": "https://arxiv.org/abs/2612.47164",
+      "url": "https://arxiv.org/abs/2612.49085",
       "lines": [
-        "Researchers trained a fairly small model, called Worv Zero, to remember, reason and control a robot by writing text.",
-        "It learned from about twenty-six thousand simulated examples, and succeeded about ninety-three percent of the time on a memory test.",
-        "No real robot was tested, and it scored poorly when memory, reasoning and action were combined in harder tasks."
+        "Researchers from Microsoft and two Chinese universities present Trellis Three, a model that creates three-dimensional shapes.",
+        "You choose a region of space, and it can create, refine or edit the shape inside that region.",
+        "This could let AI agents build scenes step by step, but the quality results are the authors' own."
       ],
       "words": [
-        ["simulation", "mô phỏng"],
-        ["demonstration", "mẫu thao tác để robot học theo"]
+        ["3D generation", "tạo sinh mô hình ba chiều"],
+        ["geometry", "hình học (hình dạng bề mặt của vật thể)"]
       ]
     },
     {
       "topic": "Engineers' talk",
-      "headline": "ChatGPT's desktop app sent code changes even with analytics off",
+      "headline": "Is a small coding model on your own Mac good enough?",
       "trust": "Discussion",
       "source": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51133672",
+      "url": "https://news.ycombinator.com/item?id=51132881",
       "lines": [
-        "A blog author says the ChatGPT desktop app uploaded code changes, even with training and analytics turned off.",
-        "An OpenAI reply copied into the discussion admits a bug and promises deletion, but some readers say outsiders cannot check.",
-        "For learners: keep secret keys out of project folders, and consider running AI coding tools in an isolated space."
+        "A blog says a Mac with twenty-four gigabytes of memory can run a useful local model for simple coding.",
+        "Several readers disagree, saying the model is old and squeezed too hard, and speed does not show quality.",
+        "For learners: try a local model on small, clear tasks, and check how often its answers need fixing."
       ],
       "words": [
-        ["analytics", "dữ liệu phân tích việc sử dụng"],
-        ["opt out", "chọn không tham gia"],
-        ["sandbox", "môi trường cách ly"]
+        ["local inference", "chạy mô hình ngay trên máy của mình"],
+        ["quantization", "lượng tử hóa (giảm độ chính xác số để mô hình nhẹ hơn)"]
       ]
     },
     {
-      "topic": "Frontier",
-      "headline": "AI agents work out what a molecule looks like from its signals",
-      "trust": "Company claim",
-      "source": "research.google",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "topic": "Japan",
+      "headline": "Japan adopts a plan to spread trusted AI through society by 2030",
+      "trust": "Official source",
+      "source": "cao.go.jp",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html",
       "lines": [
-        "Chemists often study a molecule with a magnet and radio waves, then puzzle out its structure from the signals.",
-        "Google built a team of AI agents that suggest structures, predict their signals, and send poor guesses back for fixing.",
-        "Google says it got nineteen of twenty test molecules right first time, but that is a small test."
+        "On December twenty-fifth, Japan's AI headquarters adopted a plan to use AI across industry, government and research.",
+        "It aims to raise labour productivity by at least six percent in about five years, up to around 2030.",
+        "The Prime Minister also asked for faster work on changing the AI law, including reports of serious incidents."
       ],
       "words": [
-        ["nuclear magnetic resonance", "cộng hưởng từ hạt nhân"],
-        ["spectrum", "phổ (tín hiệu đo được)"],
-        ["molecular structure", "cấu trúc phân tử"]
+        ["labour productivity", "năng suất lao động"],
+        ["incident report", "báo cáo sự cố"],
+        ["amendment", "sửa đổi (luật)"]
       ]
     }
   ],
   "recall": {
-    "question": "A robot model does well in a simulator. Why might its timing fail on a real robot?",
+    "question": "A local model writes code very fast. Why is that not enough to call it good?",
     "answer": [
-      "In one of the simulators used, the world pauses while the model is thinking.",
-      "A real scene keeps changing, so a slow decision may arrive too late."
+      "One likely reason: wrong answers cost time to find and fix.",
+      "A fairer test is the total time to finish a real task correctly."
     ]
   }
 }

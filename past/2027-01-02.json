@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-02",
+  "stories": [
+    {
+      "topic": "Language models",
+      "headline": "Grok 5 arrives in beta, with a focus on coding and engineering",
+      "trust": "Company claim",
+      "source": "spacexsi.com",
+      "url": "https://spacexsi.com/news/grok-5",
+      "lines": [
+        "SpaceX Super Intelligence has released a beta, or early test version, of its new model, Grok Five.",
+        "The company says it often matches leading rivals on coding tests, and can cost much less per task.",
+        "Its own table also shows Grok behind some rivals elsewhere, and the full safety report is still to come."
+      ],
+      "words": [
+        ["benchmark", "bài kiểm tra chuẩn để so sánh mô hình"],
+        ["beta", "bản thử nghiệm"]
+      ]
+    },
+    {
+      "topic": "Computer vision",
+      "headline": "One model builds and edits detailed 3D shapes, one region at a time",
+      "trust": "Preprint",
+      "source": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.49085",
+      "lines": [
+        "Researchers from Microsoft and two Chinese universities present Trellis Three, a model that creates three-dimensional shapes.",
+        "You choose a region of space, and it can create, refine or edit the shape inside that region.",
+        "This could let AI agents build scenes step by step, but the quality results are the authors' own."
+      ],
+      "words": [
+        ["3D generation", "tạo sinh mô hình ba chiều"],
+        ["geometry", "hình học (hình dạng bề mặt của vật thể)"]
+      ]
+    },
+    {
+      "topic": "Engineers' talk",
+      "headline": "Is a small coding model on your own Mac good enough?",
+      "trust": "Discussion",
+      "source": "news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51132881",
+      "lines": [
+        "A blog says a Mac with twenty-four gigabytes of memory can run a useful local model for simple coding.",
+        "Several readers disagree, saying the model is old and squeezed too hard, and speed does not show quality.",
+        "For learners: try a local model on small, clear tasks, and check how often its answers need fixing."
+      ],
+      "words": [
+        ["local inference", "chạy mô hình ngay trên máy của mình"],
+        ["quantization", "lượng tử hóa (giảm độ chính xác số để mô hình nhẹ hơn)"]
+      ]
+    },
+    {
+      "topic": "Japan",
+      "headline": "Japan adopts a plan to spread trusted AI through society by 2030",
+      "trust": "Official source",
+      "source": "cao.go.jp",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html",
+      "lines": [
+        "On December twenty-fifth, Japan's AI headquarters adopted a plan to use AI across industry, government and research.",
+        "It aims to raise labour productivity by at least six percent in about five years, up to around 2030.",
+        "The Prime Minister also asked for faster work on changing the AI law, including reports of serious incidents."
+      ],
+      "words": [
+        ["labour productivity", "năng suất lao động"],
+        ["incident report", "báo cáo sự cố"],
+        ["amendment", "sửa đổi (luật)"]
+      ]
+    }
+  ],
+  "recall": {
+    "question": "A local model writes code very fast. Why is that not enough to call it good?",
+    "answer": [
+      "One likely reason: wrong answers cost time to find and fix.",
+      "A fairer test is the total time to finish a real task correctly."
+    ]
+  }
+}
